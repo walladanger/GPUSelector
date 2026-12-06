@@ -1,0 +1,6 @@
+﻿lib/
+logs/
+webview2-data/
+*.exe
+*.dll
+*.log
